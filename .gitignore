@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# built fonts and the specimen ARE committed: this repo is consumed by
+# download, and retro-terminals' install-fonts.sh fetches them directly.
