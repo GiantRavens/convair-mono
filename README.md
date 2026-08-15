@@ -398,7 +398,13 @@ fixed.
 
 `LICENSE` and `OFL.txt` are the same text. The OFL FAQ asks font packages to
 ship the licence as `OFL.txt`; GitHub's detector only looks for `LICENSE`. Both
-are present so neither convention loses.
+are present so neither convention loses. Keep the header canonical — copyright
+lines straight into the licence text — or GitHub's licensee stops recognising it
+as OFL-1.1 and the repo shows no licence at all.
+
+**Convair Mono reserves no font name of its own.** Routed Gothic's RFN is
+inherited and respected; adding another would only restrict the next person.
+Name your derivative whatever you like.
 
 
 Routed Gothic is © Darren Embry, [SIL Open Font License

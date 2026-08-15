@@ -1,11 +1,7 @@
 Copyright (c) 2013-2026, Darren Embry (https://webonastick.com/),
 with Reserved Font Name Routed Gothic.
 
-Copyright (c) 2026, Skip Levens (https://github.com/GiantRavens),
-for the monospaced derivative Convair Mono.
-
-Convair Mono is a Modified Version of Routed Gothic. It does not use the
-Reserved Font Name "Routed Gothic".
+Copyright (c) 2026, Skip Levens (https://github.com/GiantRavens/convair-mono).
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
