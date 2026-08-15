@@ -396,6 +396,11 @@ fixed.
 
 ## Licence
 
+`LICENSE` and `OFL.txt` are the same text. The OFL FAQ asks font packages to
+ship the licence as `OFL.txt`; GitHub's detector only looks for `LICENSE`. Both
+are present so neither convention loses.
+
+
 Routed Gothic is © Darren Embry, [SIL Open Font License
 1.1](https://openfontlicense.org/). Convair Mono is a Modified Version under
 that licence and is released under it. "Routed Gothic" is a **Reserved Font
